@@ -1,0 +1,20 @@
+<h1>LIVE AUCTION</h1>
+
+<h2 id="player"></h2>
+<h3 id="price"></h3>
+
+<script>
+
+function update(){
+
+document.getElementById("player").innerText=
+localStorage.getItem("player")
+
+document.getElementById("price").innerText=
+"₹"+localStorage.getItem("price")+" Cr"
+
+}
+
+setInterval(update,1000)
+
+</script>

@@ -1,0 +1,34 @@
+<h1>Host Panel</h1>
+
+<button onclick="nextPlayer()">Next Player</button>
+<button onclick="sell()">Sell Player</button>
+
+<h2 id="player"></h2>
+<h3 id="price"></h3>
+
+<script src="data.js"></script>
+
+<script>
+
+let current
+let price=2
+
+function nextPlayer(){
+
+current=players[Math.floor(Math.random()*players.length)]
+
+document.getElementById("player").innerText=current.name
+document.getElementById("price").innerText="₹"+price+" Cr"
+
+localStorage.setItem("player",current.name)
+localStorage.setItem("price",price)
+
+}
+
+function sell(){
+
+localStorage.setItem("sold",current.name)
+
+}
+
+</script>
